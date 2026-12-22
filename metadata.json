@@ -1,0 +1,8 @@
+{
+  "name": "Remix Radha AI",
+  "description": "Cinematic Bhojpuri Villain Attitude AI Voice Assistant with Royal Attitude, Funny Bhojpuri, custom voice commands, and Gemini-powered voice chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
